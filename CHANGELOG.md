@@ -6,6 +6,8 @@ All notable changes to [camunda-bpmn-js-behaviors](https://github.com/camunda/ca
 
 ___Note:__ Yet to be released changes appear here._
 
+* `FIX`: skip cleanup of already removed listener container ([#145](https://github.com/camunda/camunda-bpmn-js-behaviors/pull/145))
+
 ## 1.18.0
 
 * `FEAT`: default `zeebe` script task to FEEL expression ([#136](https://github.com/camunda/camunda-bpmn-js-behaviors/pull/136))
